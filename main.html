@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title> Main </title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .card_container {
+      display: flex;
+    }
+    .card {
+      text-align: center;
+    }
+
+    .card_img {
+      width: 300px;
+      height: 300px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Tennis market</h1>
+  <div>
+    Welcome to Tennis market! <br>
+    Enjon your shopping.
+    <br>
+    <br>
+    <a href="./orderList.html">order list</a>
+  </div>
+
+  <div class="card_container">
+    <div class="card">
+      <img class="card_img" src="./img/redRacket.png">
+      <p class="card_title">Red Racket</p>
+      <input class="card_button" type="button" value="order" onclick="orderClick(1)" />
+    </div>
+
+    <div class="card">
+      <img class="card_img" src="./img/blueRacket.png">
+      <p class="card_title">Blue Racket</p>
+      <input class="card_button" type="button" value="order" onclick="orderClick(2)" />
+    </div>
+
+    <div class="card">
+      <img class="card_img" src="./img/blackRacket.png">
+      <p class="card_title">Black Racket</p>
+      <input class="card_button" type="button" value="order" onclick="orderClick(3)" />
+    </div>
+  </div>
+  <script>
+    function orderClick(productId) {
+      console.log('orderClick ' + productId)
+      window.location.href = `/order?productId=${productId}`;
+    }
+  </script>
+</body>
+
+</html>
